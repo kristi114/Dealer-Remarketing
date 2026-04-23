@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YachtWay - Dealer Remarketing Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Figtree:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --brand-gradient: linear-gradient(254deg,#8729FA,#2B0075);
+  --brand-gradient-subtle: linear-gradient(254deg,rgba(135,41,250,0.08),rgba(43,0,117,0.08));
+  --brand-50:#F3EDFB;
+  --brand-100:#E6DCF4;
+  --brand-200:#CCB9E7;
+  --brand-300:#B297D9;
+  --brand-400:#9875CB;
+  --brand-600:#6430B0;
+  --brand-700:#480EA3;
+  --brand-800:#260754;
+  --brand-900:#2B0351;
+  --gray-10:#F9FAFB;
+  --gray-25:#F6F6F7;
+  --gray-50:#F1F1F2;
+  --gray-100:#DCDCDE;
+  --gray-200:#C1C1C4;
+  --gray-300:#A6A6AB;
+  --gray-500:#777779;
+  --gray-600:#575760;
+  --gray-700:#3C3C46;
+  --gray-800:#2F3F3D;
+  --gray-900:#22222D;
+  --white:#FFFFFF;
+  --warn-50:#FFFAEB;
+  --warn-300:#FEC84B;
+  --warn-600:#DC6803;
+  --warn-700:#B54708;
+  --error-50:#FEF3F2;
+  --error-600:#D92020;
+  --success-50:#ECFDF3;
+  --success-600:#039855;
+  --ff-head:'Poppins',sans-serif;
+  --ff-body:'Figtree',sans-serif;
+  --radius-sm:6px;
+  --radius-md:10px;
+  --radius-lg:16px;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.06),0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md:0 4px 16px rgba(43,0,117,0.10);
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:var(--ff-body);
+  font-size:18px;
+  line-height:1.7;
+  color:var(--gray-900);
+  background:#FFFFFF;
+}
+
+/* ── LAYOUT ── */
+.page{max-width:860px;margin:0 auto;padding:0 32px}
+
+/* ── COVER ── */
+.cover{
+  background:var(--brand-gradient);
+  padding:80px 64px 72px;
+  position:relative;
+  overflow:hidden;
+}
+.cover::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:url("data:image/svg+xml,%3Csvg width='600' height='600' viewBox='0 0 600 600' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='rgba(255,255,255,0.04)' stroke-width='1'%3E%3Ccircle cx='300' cy='300' r='250'/%3E%3Ccircle cx='300' cy='300' r='180'/%3E%3Ccircle cx='300' cy='300' r='110'/%3E%3C/g%3E%3C/svg%3E") right -80px center / 520px no-repeat;
+  pointer-events:none;
+}
+.cover-wordmark{
+  font-family:var(--ff-head);
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.6);
+  margin-bottom:48px;
+}
+.cover-wordmark span{color:#FFFFFF}
+.cover-label{
+  display:inline-block;
+  font-family:var(--ff-body);
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.55);
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:20px;
+  padding:4px 16px;
+  margin-bottom:20px;
+}
+.cover-title{
+  font-family:var(--ff-head);
+  font-size:42px;
+  font-weight:700;
+  color:#FFFFFF;
+  line-height:1.15;
+  letter-spacing:-0.02em;
+  margin-bottom:16px;
+}
+.cover-sub{
+  font-size:17px;
+  color:rgba(255,255,255,0.65);
+  font-weight:300;
+  margin-bottom:60px;
+  max-width:480px;
+}
+.cover-meta{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  max-width:480px;
+}
+.cover-meta-item{
+  background:rgba(255,255,255,0.1);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:var(--radius-md);
+  padding:16px 18px;
+}
+.cover-meta-label{
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.45);
+  margin-bottom:4px;
+}
+.cover-meta-value{
+  font-family:var(--ff-head);
+  font-size:18px;
+  font-weight:600;
+  color:#FFFFFF;
+}
+
+/* ── SECTION WRAPPER ── */
+.section{padding:56px 0 0}
+.section-inner{padding:0 0 56px;border-bottom:1px solid var(--gray-100)}
+.section:last-of-type .section-inner{border-bottom:none}
+
+.section-label{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--brand-600);
+  margin-bottom:12px;
+}
+.section-label::before{
+  content:'';
+  display:block;
+  width:20px;
+  height:2px;
+  background:var(--brand-gradient);
+  border-radius:2px;
+}
+.section-title{
+  font-family:var(--ff-head);
+  font-size:28px;
+  font-weight:700;
+  color:var(--gray-900);
+  line-height:1.25;
+  letter-spacing:-0.01em;
+  margin-bottom:20px;
+}
+.section-body{
+  font-size:18px;
+  color:var(--gray-600);
+  line-height:1.75;
+  margin-bottom:16px;
+}
+.section-body:last-child{margin-bottom:0}
+.section-body strong{color:var(--gray-800);font-weight:600}
+
+/* ── STAGE CARDS (How it Works) ── */
+.stages{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:32px}
+.stage-card{
+  background:var(--gray-10);
+  border:1px solid var(--gray-100);
+  border-radius:var(--radius-lg);
+  padding:24px 20px;
+  position:relative;
+}
+.stage-num{
+  font-family:var(--ff-head);
+  font-size:36px;
+  font-weight:700;
+  background:var(--brand-gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  line-height:1;
+  margin-bottom:12px;
+}
+.stage-title{
+  font-family:var(--ff-head);
+  font-size:16px;
+  font-weight:600;
+  color:var(--gray-800);
+  margin-bottom:8px;
+}
+.stage-body{font-size:16px;color:var(--gray-500);line-height:1.6}
+
+/* ── TIER CARDS ── */
+.tiers{display:flex;flex-direction:column;gap:24px;margin-top:12px}
+.tier-card{
+  border:1px solid var(--gray-100);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.tier-header{
+  background:var(--gray-900);
+  padding:22px 28px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.tier-name{
+  font-family:var(--ff-head);
+  font-size:18px;
+  font-weight:700;
+  color:#FFFFFF;
+}
+.tier-tagline{
+  font-size:16px;
+  color:rgba(255,255,255,0.5);
+  font-weight:300;
+  margin-top:2px;
+}
+.tier-price{
+  font-family:var(--ff-head);
+  font-size:22px;
+  font-weight:700;
+  color:#FFFFFF;
+  white-space:nowrap;
+}
+.tier-price-sub{
+  font-size:14px;
+  color:rgba(255,255,255,0.45);
+  font-weight:400;
+  text-align:right;
+  margin-top:2px;
+}
+.tier-body{background:#FFFFFF}
+.tier-row{
+  display:grid;
+  grid-template-columns:200px 1fr;
+  border-bottom:1px solid var(--gray-50);
+  padding:16px 28px;
+  align-items:start;
+}
+.tier-row:last-child{border-bottom:none}
+.tier-row:nth-child(even){background:var(--gray-10)}
+.tier-row-label{
+  font-size:14px;
+  font-weight:600;
+  color:var(--gray-500);
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  padding-top:2px;
+}
+.tier-row-value{
+  font-size:16px;
+  color:var(--gray-700);
+  line-height:1.6;
+}
+.tier-note{
+  background:var(--brand-50);
+  border-top:1px solid var(--brand-100);
+  padding:16px 28px;
+  font-size:16px;
+  color:var(--brand-700);
+  font-style:italic;
+  line-height:1.6;
+}
+
+/* ── DEALERSHIP CARD ── */
+.dealer-card{
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-md);
+  border:1px solid var(--brand-200);
+}
+.dealer-header{
+  background:var(--brand-gradient);
+  padding:28px 32px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+}
+.dealer-badge{
+  display:inline-block;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.6);
+  border:1px solid rgba(255,255,255,0.3);
+  border-radius:20px;
+  padding:3px 12px;
+  margin-bottom:8px;
+}
+.dealer-name{
+  font-family:var(--ff-head);
+  font-size:22px;
+  font-weight:700;
+  color:#FFFFFF;
+  letter-spacing:-0.01em;
+}
+.dealer-sub{
+  font-size:16px;
+  color:rgba(255,255,255,0.55);
+  margin-top:3px;
+}
+.dealer-price-block{text-align:right}
+.dealer-price{
+  font-family:var(--ff-head);
+  font-size:30px;
+  font-weight:700;
+  color:#FFFFFF;
+}
+.dealer-price-sub{
+  font-size:14px;
+  color:rgba(255,255,255,0.45);
+  margin-top:3px;
+}
+.dealer-savings{
+  display:inline-block;
+  background:rgba(255,255,255,0.15);
+  border:1px solid rgba(255,255,255,0.25);
+  border-radius:20px;
+  padding:3px 12px;
+  font-size:14px;
+  color:rgba(255,255,255,0.8);
+  margin-top:6px;
+}
+.dealer-body{background:#FFFFFF}
+
+/* ── ADD-ONS TABLE ── */
+.addons-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:24px;
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  border:1px solid var(--gray-100);
+}
+.addons-table th{
+  background:var(--gray-900);
+  color:#FFFFFF;
+  font-family:var(--ff-head);
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  padding:16px 20px;
+  text-align:left;
+}
+.addons-table td{
+  padding:16px 20px;
+  font-size:16px;
+  color:var(--gray-700);
+  border-bottom:1px solid var(--gray-50);
+  vertical-align:top;
+}
+.addons-table tr:last-child td{border-bottom:none}
+.addons-table tr:nth-child(even) td{background:var(--gray-10)}
+.price-tag{
+  font-family:var(--ff-head);
+  font-weight:600;
+  color:var(--brand-600);
+  white-space:nowrap;
+}
+.included-tag{
+  display:inline-block;
+  background:var(--success-50);
+  color:var(--success-600);
+  font-size:14px;
+  font-weight:600;
+  padding:3px 10px;
+  border-radius:20px;
+}
+
+/* ── AMPLIFIED SOCIAL CARD ── */
+.amplified-card{
+  border:1px solid var(--gray-100);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  margin-top:32px;
+}
+.amplified-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+  padding:24px 28px;
+  background:var(--gray-900);
+}
+.amplified-name-block{}
+.amplified-chip{
+  display:inline-block;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  background:rgba(135,41,250,0.3);
+  color:rgba(255,255,255,0.8);
+  border-radius:20px;
+  padding:3px 12px;
+  margin-bottom:6px;
+}
+.amplified-name{
+  font-family:var(--ff-head);
+  font-size:18px;
+  font-weight:700;
+  color:#FFFFFF;
+}
+.amplified-pricing{
+  text-align:right;
+}
+.amplified-member-label{
+  font-size:13px;
+  color:rgba(255,255,255,0.45);
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  margin-bottom:4px;
+}
+.amplified-price-row{
+  display:flex;
+  align-items:baseline;
+  gap:10px;
+  justify-content:flex-end;
+}
+.amplified-price{
+  font-family:var(--ff-head);
+  font-size:28px;
+  font-weight:700;
+  color:#FFFFFF;
+}
+.amplified-period{
+  font-size:16px;
+  color:rgba(255,255,255,0.45);
+}
+.amplified-retail{
+  font-size:16px;
+  color:rgba(255,255,255,0.35);
+  text-decoration:line-through;
+  text-align:right;
+  margin-top:2px;
+}
+.amplified-body{
+  padding:24px 28px;
+  background:#FFFFFF;
+}
+.amplified-desc{
+  font-size:16px;
+  color:var(--gray-600);
+  line-height:1.7;
+  margin-bottom:22px;
+}
+.amplified-includes-label{
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--gray-400, #9875CB);
+  margin-bottom:16px;
+}
+.amplified-deliverables{
+  list-style:none;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin-bottom:22px;
+}
+.amplified-deliverables li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:16px;
+  color:var(--gray-700);
+}
+.del-dot{
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--brand-gradient);
+  flex-shrink:0;
+}
+.amplified-audience{
+  background:var(--brand-gradient);
+  border-radius:var(--radius-md);
+  padding:16px 18px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+.amplified-audience-num{
+  font-family:var(--ff-head);
+  font-size:22px;
+  font-weight:700;
+  color:#FFFFFF;
+  white-space:nowrap;
+}
+.amplified-audience-desc{
+  font-size:16px;
+  color:rgba(255,255,255,0.65);
+}
+.amplified-caveat{
+  margin-top:16px;
+  padding:16px 18px;
+  background:var(--warn-50);
+  border-left:3px solid var(--warn-300);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  font-size:16px;
+  color:var(--warn-700);
+  line-height:1.6;
+}
+.amplified-caveat strong{color:var(--warn-600)}
+
+/* ── CAVEAT BOX ── */
+.caveat-box{
+  background:var(--warn-50);
+  border-left:4px solid var(--warn-300);
+  border-radius:0 var(--radius-md) var(--radius-md) 0;
+  padding:20px 24px;
+  margin:24px 0;
+}
+.caveat-title{
+  font-family:var(--ff-head);
+  font-size:16px;
+  font-weight:600;
+  color:var(--warn-600);
+  margin-bottom:10px;
+}
+.caveat-body{
+  font-size:16px;
+  color:var(--warn-700);
+  line-height:1.7;
+}
+.caveat-body p{margin-bottom:10px}
+.caveat-body p:last-child{margin-bottom:0}
+
+/* ── EXPECTATION CARDS ── */
+.expectation-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.expectation-card{
+  background:var(--gray-10);
+  border:1px solid var(--gray-100);
+  border-radius:var(--radius-md);
+  padding:22px;
+}
+.expectation-icon{
+  width:36px;
+  height:36px;
+  border-radius:var(--radius-sm);
+  background:var(--brand-50);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:16px;
+}
+.expectation-icon svg{width:18px;height:18px;stroke:var(--brand-600);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.expectation-title{
+  font-family:var(--ff-head);
+  font-size:16px;
+  font-weight:600;
+  color:var(--gray-800);
+  margin-bottom:8px;
+}
+.expectation-body{font-size:16px;color:var(--gray-500);line-height:1.65}
+
+/* ── NEXT STEPS ── */
+.steps-list{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.steps-list li{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  background:var(--gray-10);
+  border:1px solid var(--gray-100);
+  border-radius:var(--radius-md);
+  padding:16px 20px;
+  font-size:16px;
+  color:var(--gray-700);
+  line-height:1.6;
+}
+.step-num{
+  width:26px;
+  height:26px;
+  border-radius:50%;
+  background:var(--brand-gradient);
+  color:#FFFFFF;
+  font-family:var(--ff-head);
+  font-size:14px;
+  font-weight:700;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-shrink:0;
+  margin-top:1px;
+}
+
+/* ── CONTACT STRIP ── */
+.contact-strip{
+  background:var(--gray-900);
+  border-radius:var(--radius-lg);
+  padding:28px 32px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:16px;
+  margin-top:32px;
+}
+.contact-text{}
+.contact-label{
+  font-size:14px;
+  font-weight:500;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  color:rgba(255,255,255,0.4);
+  margin-bottom:4px;
+}
+.contact-value{
+  font-family:var(--ff-head);
+  font-size:17px;
+  font-weight:600;
+  color:#FFFFFF;
+}
+.contact-items{display:flex;gap:24px;flex-wrap:wrap}
+
+/* ── FOOTER ── */
+.footer{
+  text-align:center;
+  padding:40px 0 48px;
+  border-top:1px solid var(--gray-100);
+  margin-top:56px;
+}
+.footer-wordmark{
+  font-family:var(--ff-head);
+  font-size:20px;
+  font-weight:700;
+  background:var(--brand-gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  margin-bottom:4px;
+}
+.footer-tagline{
+  font-size:16px;
+  color:var(--gray-300);
+  font-style:italic;
+}
+.footer-note{
+  font-size:13px;
+  color:var(--gray-200);
+  margin-top:16px;
+}
+
+/* ── UTIL ── */
+.mt8{margin-top:8px}
+.mt16{margin-top:16px}
+.mt24{margin-top:24px}
+.mt32{margin-top:32px}
+.chip{
+  display:inline-block;
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  padding:3px 10px;
+  border-radius:20px;
+}
+.chip-brand{background:var(--brand-50);color:var(--brand-700)}
+.chip-gray{background:var(--gray-50);color:var(--gray-600)}
+
+@media(max-width:640px){
+  .cover{padding:48px 32px 48px}
+  .cover-title{font-size:30px}
+  .stages{grid-template-columns:1fr}
+  .expectation-grid{grid-template-columns:1fr}
+  .tier-row{grid-template-columns:1fr;gap:4px}
+  .tier-row-label{font-size:13px}
+  .amplified-deliverables{grid-template-columns:1fr}
+  .cover-meta{grid-template-columns:1fr}
+  .dealer-header{flex-direction:column;align-items:flex-start}
+  .dealer-price-block{text-align:left}
+  .amplified-header{flex-direction:column;align-items:flex-start}
+  .amplified-pricing{text-align:left}
+  .amplified-price-row{justify-content:flex-start}
+}
+
+@media print{
+  .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .brand-gradient{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{font-size:16px}
+  .section{padding:36px 0 0}
+  .section-inner{padding:0 0 36px}
+}
+</style>
+</head>
+<body>
+
+<!-- ══ COVER ════════════════════════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="page">
+    <div class="cover-wordmark"><span>YachtWay</span> &nbsp;|&nbsp; Dealer Services</div>
+    <div class="cover-label">Remarketing Proposal</div>
+    <h1 class="cover-title">Reach the buyers<br>who already found you.</h1>
+    <p class="cover-sub">A fully managed advertising program built on behavioral data, not guesswork.</p>
+    <div class="cover-meta">
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Prepared for</div>
+        <div class="cover-meta-value">[Dealer Name]</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Date</div>
+        <div class="cover-meta-value">[Date]</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+<!-- ══ WHAT THIS IS ════════════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Overview</div>
+  <h2 class="section-title">What This Is</h2>
+  <p class="section-body">YachtWay offers a fully managed remarketing service designed to keep your listings in front of buyers who have already expressed interest. This is not a broad awareness campaign. It is a precision advertising program built on real behavioral data: who watched your Spotlight video, who spent time on your listing, and who returned to the platform more than once.</p>
+  <p class="section-body">Every campaign is managed end to end by YachtWay. Ad spend is included in your package price. You do not need an agency, a marketing team, or any existing advertising infrastructure. You need inventory and a commitment to the program.</p>
+</div>
+</div>
+
+<!-- ══ HOW IT WORKS ═════════════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Process</div>
+  <h2 class="section-title">How It Works</h2>
+  <p class="section-body">The YachtWay remarketing system operates in three stages, from building the audience to following up with them to reporting what happened.</p>
+  <div class="stages">
+    <div class="stage-card">
+      <div class="stage-num">01</div>
+      <div class="stage-title">Audience Creation</div>
+      <p class="stage-body">When your Spotlight video is published on YachtWay's YouTube channel and promoted across our social accounts, it begins building an audience of warm, engaged viewers. Buyers who visit and interact with your listing on YachtWay.com are captured simultaneously as a retargeting audience.</p>
+    </div>
+    <div class="stage-card">
+      <div class="stage-num">02</div>
+      <div class="stage-title">Targeted Follow-Up</div>
+      <p class="stage-body">Once an audience is established, YachtWay runs paid retargeting campaigns across Google Display, YouTube pre-roll where applicable, and Meta (Facebook and Instagram). These ads are served only to people who have already demonstrated interest in your vessel or your dealership.</p>
+    </div>
+    <div class="stage-card">
+      <div class="stage-num">03</div>
+      <div class="stage-title">Reporting</div>
+      <p class="stage-body">Every month, you receive a plain-language performance report covering impressions, clicks, click-through rate, cost per click, and where applicable, video view-through data. We report what we can measure. We do not manufacture metrics.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ══ PACKAGES ════════════════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Packages</div>
+  <h2 class="section-title">Per-Vessel Packages</h2>
+  <p class="section-body">All packages below are priced per vessel with a scope of one active listing. For dealers running multiple listings simultaneously, see the Dealership Package and add-on options that follow.</p>
+
+  <div class="tiers">
+
+    <!-- TIER 1 -->
+    <div class="tier-card">
+      <div class="tier-header">
+        <div>
+          <div class="tier-name">Tier 1 &nbsp;-&nbsp; Reach</div>
+          <div class="tier-tagline">Keep interested buyers engaged</div>
+        </div>
+        <div>
+          <div class="tier-price">$750<span style="font-size:16px;font-weight:400;opacity:0.5"> / mo</span></div>
+          <div class="tier-price-sub">per vessel</div>
+        </div>
+      </div>
+      <div class="tier-body">
+        <div class="tier-row">
+          <div class="tier-row-label">Ad Spend</div>
+          <div class="tier-row-value">$425 / month</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Management</div>
+          <div class="tier-row-value">$325 / month &mdash; setup, management, reporting</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Vessel Scope</div>
+          <div class="tier-row-value">1 active listing. Spotlight video not required, but recommended.</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Platforms</div>
+          <div class="tier-row-value">Google Display Network + Meta (Facebook and Instagram) - retargeting audiences only</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">We Report</div>
+          <div class="tier-row-value">Impressions, clicks, cost per click, website return visits</div>
+        </div>
+      </div>
+      <div class="tier-note">At this budget, reach is intentionally focused. The Reach package is best understood as a buyer retention tool - keeping interested parties engaged while they research. It is not designed to generate high lead volume on its own.</div>
+    </div>
+
+    <!-- TIER 2 -->
+    <div class="tier-card">
+      <div class="tier-header">
+        <div>
+          <div class="tier-name">Tier 2 &nbsp;-&nbsp; Momentum</div>
+          <div class="tier-tagline">Activate your Spotlight video audience</div>
+        </div>
+        <div>
+          <div class="tier-price">$1,500<span style="font-size:16px;font-weight:400;opacity:0.5"> / mo</span></div>
+          <div class="tier-price-sub">per vessel</div>
+        </div>
+      </div>
+      <div class="tier-body">
+        <div class="tier-row">
+          <div class="tier-row-label">Ad Spend</div>
+          <div class="tier-row-value">$900 / month</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Management</div>
+          <div class="tier-row-value">$600 / month &mdash; setup, management, reporting</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Vessel Scope</div>
+          <div class="tier-row-value">1 active listing. Spotlight video strongly recommended.</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Platforms</div>
+          <div class="tier-row-value">Google Display + Meta retargeting + YouTube pre-roll served to Spotlight video viewers</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">We Report</div>
+          <div class="tier-row-value">All Reach metrics, plus YouTube view-through rate and video engagement data</div>
+        </div>
+      </div>
+      <div class="tier-note">This is the tier where retargeting becomes meaningfully effective. A Spotlight video is strongly recommended before enrolling. Without one, the YouTube pre-roll component cannot be activated and the audience pool will be smaller.</div>
+    </div>
+
+    <!-- TIER 3 -->
+    <div class="tier-card">
+      <div class="tier-header">
+        <div>
+          <div class="tier-name">Tier 3 &nbsp;-&nbsp; Accelerate</div>
+          <div class="tier-tagline">Full-channel presence for a single vessel</div>
+        </div>
+        <div>
+          <div class="tier-price">$2,500<span style="font-size:16px;font-weight:400;opacity:0.5"> / mo</span></div>
+          <div class="tier-price-sub">per vessel</div>
+        </div>
+      </div>
+      <div class="tier-body">
+        <div class="tier-row">
+          <div class="tier-row-label">Ad Spend</div>
+          <div class="tier-row-value">$1,500 / month</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Management</div>
+          <div class="tier-row-value">$1,000 / month &mdash; setup, management, reporting</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Vessel Scope</div>
+          <div class="tier-row-value">1 active listing. Spotlight video required.</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">Platforms</div>
+          <div class="tier-row-value">Google Display + Meta + YouTube pre-roll + Google Search (vessel-specific and brand search terms) + platform-based retargeting of YachtWay.com listing visitors</div>
+        </div>
+        <div class="tier-row">
+          <div class="tier-row-label">We Report</div>
+          <div class="tier-row-value">All Momentum metrics, plus search impression share and keyword performance data</div>
+        </div>
+      </div>
+      <div class="tier-note">Google Search campaigns require time and keyword data to optimize. This package delivers the best results for dealers committed to a full program with a Spotlight video in place. Not recommended for campaigns shorter than 90 days.</div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<!-- ══ DEALERSHIP PACKAGE ══════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Multi-Vessel</div>
+  <h2 class="section-title">Dealership Package</h2>
+  <p class="section-body">For dealers running multiple active listings, the Dealership Package provides Momentum-level campaign management across up to five vessels under a single monthly investment.</p>
+  <div class="mt24">
+  <div class="dealer-card">
+    <div class="dealer-header">
+      <div>
+        <div class="dealer-badge">Full Dealership</div>
+        <div class="dealer-name">Dealership Package</div>
+        <div class="dealer-sub">Momentum-level campaigns</br> across your full active inventory</div>
+      </div>
+      <div class="dealer-price-block">
+        <div class="dealer-price">$5,995<span style="font-size:16px;font-weight:400;opacity:0.5"> / mo</span></div>
+        <div class="dealer-price-sub">up to 5 active listings</div>
+        <div class="dealer-savings">Saves $1,505 vs. 5 individual Momentum packages</div>
+      </div>
+    </div>
+    <div class="dealer-body">
+      <div class="tier-row">
+        <div class="tier-row-label">Ad Spend</div>
+        <div class="tier-row-value">$3,600 / month across all five vessels</div>
+      </div>
+      <div class="tier-row">
+        <div class="tier-row-label">Management</div>
+        <div class="tier-row-value">$2,395 / month &mdash; setup, management, consolidated reporting</div>
+      </div>
+      <div class="tier-row">
+        <div class="tier-row-label">Vessel Scope</div>
+        <div class="tier-row-value">Up to 5 active listings. Spotlight video strongly recommended per vessel.</div>
+      </div>
+      <div class="tier-row">
+        <div class="tier-row-label">Platforms</div>
+        <div class="tier-row-value">Google Display + Meta + YouTube pre-roll per vessel</div>
+      </div>
+      <div class="tier-row">
+        <div class="tier-row-label">We Report</div>
+        <div class="tier-row-value">Per-vessel impressions, clicks, CTR, cost per click, video view-through data, monthly consolidated report</div>
+      </div>
+      <div class="tier-row" style="border-bottom:none">
+        <div class="tier-row-label">Larger Fleets</div>
+        <div class="tier-row-value">Inventories larger than five active listings are quoted directly. Contact your account team.</div>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+</div>
+
+<!-- ══ ADD-ONS ═════════════════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Add-Ons</div>
+  <h2 class="section-title">Additional Services</h2>
+  <p class="section-body">The following add-ons are available to any package.</p>
+
+  <!-- Amplified Social Promotion -->
+  <div class="amplified-card">
+    <div class="amplified-header">
+      <div class="amplified-name-block">
+        <div class="amplified-chip">Social Add-On</div>
+        <div class="amplified-name">Amplified Social Promotion</div>
+      </div>
+      <div class="amplified-pricing">
+        <div class="amplified-member-label">For Members</div>
+        <div class="amplified-price-row">
+          <span class="amplified-price">$450</span>
+          <span class="amplified-period">/ mo</span>
+        </div>
+        <div class="amplified-retail">$570 / mo regular rate</div>
+      </div>
+    </div>
+    <div class="amplified-body">
+      <p class="amplified-desc">Get more eyes on your listing with a full month of dedicated promotion across YachtWay's social channels. While your shoot includes one initial post, this add-on extends the momentum with a steady stream of content over four weeks, including one photo post, one video reel, and two story posts.</p>
+      <div class="amplified-includes-label">Included each month</div>
+      <ul class="amplified-deliverables">
+        <li><div class="del-dot"></div>One photo post</li>
+        <li><div class="del-dot"></div>One video reel</li>
+        <li><div class="del-dot"></div>Two story posts</li>
+        <li><div class="del-dot"></div>Four weeks of consistent promotion</li>
+      </ul>
+      <div class="amplified-audience">
+        <div>
+          <div class="amplified-audience-num">1.9M+ viewers</div>
+          <div class="amplified-audience-desc">Direct reach to YachtWay's global audience of qualified buyers</div>
+        </div>
+      </div>
+      <div class="amplified-caveat">
+        <strong>A note on social ROI:</strong> Social amplification builds visibility and creates initial touchpoints that feed your retargeting audience. What it does not produce is a directly measurable lead count. We will not report fabricated social attribution metrics. The value is real and cumulative - it is not a number we can hand you at the end of the month.
+      </div>
+    </div>
+  </div>
+
+  <!-- Other add-ons -->
+  <table class="addons-table">
+    <thead>
+      <tr>
+        <th style="width:55%">Add-On</th>
+        <th style="width:22%">Price</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Additional vessel listing (same tier, same campaign cycle)</td>
+        <td><span class="price-tag">$400 / mo</span></td>
+        <td style="color:var(--gray-400);font-size:16px">Same service tier as the base package</td>
+      </tr>
+      <tr>
+        <td>YachtWay Studio Spotlight Video</td>
+        <td><span class="price-tag">Studio rates</span></td>
+        <td style="color:var(--gray-400);font-size:16px">Required for Momentum, Accelerate, and Dealership packages</td>
+      </tr>
+      <tr>
+        <td>Monthly performance report with plain-language summary</td>
+        <td><span class="included-tag">Included</span></td>
+        <td style="color:var(--gray-400);font-size:16px">All packages</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+</div>
+
+<!-- ══ SETTING EXPECTATIONS ════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Important</div>
+  <h2 class="section-title">Setting Expectations</h2>
+  <p class="section-body">This section matters. Read it carefully before committing to any package.</p>
+
+  <div class="expectation-grid">
+    <div class="expectation-card">
+      <div class="expectation-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      </div>
+      <div class="expectation-title">No Lead Guarantees</div>
+      <p class="expectation-body">YachtWay does not guarantee leads, inquiries, or sales. No remarketing program can. What we guarantee is that your campaigns will run, your budget will be spent on your audience, and you will receive an honest report of what happened.</p>
+    </div>
+    <div class="expectation-card">
+      <div class="expectation-icon">
+        <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      </div>
+      <div class="expectation-title">Buyer Journeys Are Not Linear</div>
+      <p class="expectation-body">Buyers in this market do not see one ad and call. A buyer might watch your Spotlight video, return to the listing three times, see a retargeting ad, visit your website directly, attend a boat show, and then call - all before making first contact.</p>
+    </div>
+    <div class="expectation-card">
+      <div class="expectation-icon">
+        <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      </div>
+      <div class="expectation-title">Attribution Is Imperfect</div>
+      <p class="expectation-body">When a lead calls your dealership, it may appear to have originated from your website, a boat show, or nowhere in particular. In many cases it began much earlier - with your YachtWay listing or Spotlight video. That trail is real, even when it is invisible.</p>
+    </div>
+    <div class="expectation-card">
+      <div class="expectation-icon">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <div class="expectation-title">Evaluate Over Time</div>
+      <p class="expectation-body">The right way to evaluate this program is over time, not month to month. Dealers who commit to 90 days or more are in a position to see meaningful patterns. Dealers looking for immediate lead attribution will likely be disappointed, regardless of which program they use.</p>
+    </div>
+  </div>
+
+  <div class="caveat-box mt32">
+    <div class="caveat-title">What we report vs. what we cannot</div>
+    <div class="caveat-body">
+      <p>Your monthly report will show campaign-level data: who saw your ads, who clicked, and what it cost. It will not show closed deals. The connection between a retargeting impression and a signed purchase agreement is real, but it is not a straight line, and we will not pretend it is.</p>
+      <p>A lead that appears to have come from your website or a boat show may have started its journey from your YachtWay listing weeks earlier. We will note this context in your reporting where evidence supports it, but we will never claim credit we cannot demonstrate.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══ NEXT STEPS ══════════════════════════════════════════════════════════ -->
+<div class="section">
+<div class="section-inner">
+  <div class="section-label">Getting Started</div>
+  <h2 class="section-title">Next Steps</h2>
+  <p class="section-body">To begin, we need four things from you.</p>
+
+  <ul class="steps-list">
+    <li><div class="step-num">1</div>Confirmation of which package you are enrolling in</li>
+    <li><div class="step-num">2</div>A list of the vessel listings you want to include in the program</li>
+    <li><div class="step-num">3</div>Confirmation of whether a Spotlight video has been produced for each vessel - required for Momentum, Accelerate, and Dealership packages</li>
+    <li><div class="step-num">4</div>Approval to begin campaign setup</li>
+  </ul>
+
+  <div class="contact-strip">
+    <div class="contact-items">
+      <div class="contact-text">
+        <div class="contact-label">For questions or studio scheduling</div>
+        <div class="contact-value">Contact your Account Manager</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════ -->
+<div class="footer">
+  <div class="footer-wordmark">YachtWay</div>
+  <div class="footer-tagline">Your Yacht. Your Way.</div>
+  <div class="footer-note">YachtWay.com &nbsp;&nbsp;|&nbsp;&nbsp; Confidential &nbsp;&nbsp;|&nbsp;&nbsp; Dealer Remarketing Proposal</div>
+</div>
+
+</div><!-- /page -->
+</body>
+</html>
